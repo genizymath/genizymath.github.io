@@ -666,7 +666,7 @@
     "iframe/693-fix.html",
     "iframe/694-fix2.html",
     "iframe/695-fix.html",
-    "iframe/696-fix3.html",
+    "iframe/696-fix4.html",
     "iframe/697-fix2.html",
     "iframe/698-fix2.html",
     "iframe/699-fix.html",
@@ -857,5 +857,10 @@
     "iframe/884.html",
     "iframe/885.html",
     "iframe/886.html",
-    "iframe/887.html"
+    "iframe/887.html",
+    "iframe/888.html",
+    "iframe/889.html",
+    "iframe/890.html",
+    "iframe/891.html",
+    "iframe/892.html"
 ]
